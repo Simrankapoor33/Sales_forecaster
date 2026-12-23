@@ -1,0 +1,4 @@
+,MAE,RMSE,RMSLE,WAPE %
+Baseline (same as last week),86.927,313.827,0.547,18.506
+LightGBM,62.119,220.699,0.396,13.225
+Improvement %,28.539,29.675,27.518,28.539
